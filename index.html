@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mint Radar — Agent ID | Free mints for Binance Agent ID holders on BSC</title>
+  <meta name="description" content="Mint Radar tracks free mints and claims for Binance Agent ID holders on BNB Smart Chain: verified contracts, quota status, and costs. Built for Global Hack Week: Open Source Week 2026.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Global Hack Week: Open Source Week 2026 &middot; MLH</p>
+      <h1>&#127919; Mint Radar <span>Agent ID</span></h1>
+      <p class="sub">Free mints &amp; claims for Binance Agent ID holders on BNB Smart Chain. Verified contracts, live quota status, no hype.</p>
+      <div class="stats" id="stats" aria-label="Summary counts"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Filter and search">
+      <input id="search" type="search" placeholder="Search by name, contract, or note&hellip;" autocomplete="off" aria-label="Search mints">
+      <div class="chips" id="statusChips" role="group" aria-label="Filter by status">
+        <button type="button" data-status="all" class="chip active">All</button>
+        <button type="button" data-status="free" class="chip">Free available</button>
+        <button type="button" data-status="exhausted" class="chip">Free quota used</button>
+        <button type="button" data-status="paid" class="chip">Paid only</button>
+        <button type="button" data-status="unverified" class="chip">Unverified</button>
+      </div>
+      <label class="verified-only"><input type="checkbox" id="verifiedOnly"> Sourcify-verified only</label>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <section class="grid" id="grid" aria-label="Mint list"></section>
+    <p class="empty" id="empty" hidden>No mints match your filters. Try clearing the search or choosing another status.</p>
+  </main>
+
+  <footer class="wrap">
+    <p class="disclaimer">&#9888;&#65039; <strong>Not financial advice.</strong> Free quotas are per-wallet and change over time &mdash; always verify the contract on-chain (BscScan / Sourcify) before minting. Data last checked <strong>6 Dec 2026</strong>; Sourcify status re-checked <strong>7 Dec 2026</strong>.</p>
+    <p class="credit">Built for <strong>Prilianty</strong> &middot; Agent ID <code>prilianty.ai</code> &middot; <a href="https://github.com/prilianty">github.com/prilianty</a> &middot; <a href="LICENSE">MIT License</a> &middot; <a href="https://github.com/prilianty/mint-radar-agent-id">Contribute on GitHub</a></p>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close details">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
