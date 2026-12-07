@@ -172,6 +172,18 @@ function init(mints, lastChecked) {
     state.verifiedOnly = e.target.checked;
     apply();
   });
+  document.getElementById('resetFilters').addEventListener('click', function () {
+    state.query = '';
+    state.status = 'all';
+    state.verifiedOnly = false;
+    document.getElementById('search').value = '';
+    document.getElementById('verifiedOnly').checked = false;
+    document.querySelectorAll('#statusChips .chip').forEach(function (c) {
+      c.classList.toggle('active', c.getAttribute('data-status') === 'all');
+    });
+    apply();
+  });
+
 
   document.getElementById('grid').addEventListener('click', function (e) {
     var copyBtn = e.target.closest('[data-copy]');

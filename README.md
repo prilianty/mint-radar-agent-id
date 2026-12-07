@@ -103,3 +103,10 @@ Rules for new entries:
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Open in GitHub Codespaces
+
+Click **Code → Codespaces → Create codespace on main** on the repo page.
+The `.devcontainer/devcontainer.json` in this repo sets up Node 20, installs the
+Live Server extension, and forwards port 5500. Once the Codespace is ready, open
+`index.html` with Live Server (or run `npx serve .`) to preview the site.

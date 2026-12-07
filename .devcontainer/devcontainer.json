@@ -1,0 +1,11 @@
+{
+  "name": "Mint Radar",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ritwickdey.LiveServer"]
+    }
+  },
+  "forwardPorts": [5500],
+  "postCreateCommand": "echo 'Mint Radar Codespace ready. Preview with Live Server on port 5500, or run: npx serve .'"
+}
